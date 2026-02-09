@@ -1,4 +1,4 @@
-# 🏡 House Price Prediction - End-to-End MLOps Pipeline (ZenML + MLflow)
+# House Price Prediction - End-to-End MLOps Pipeline (ZenML + MLflow)
 
 This project is an **end-to-end machine learning pipeline** for **house price prediction**, built with **ZenML** and **MLflow**, following real-world **MLOps and production-ready practices**.
 
